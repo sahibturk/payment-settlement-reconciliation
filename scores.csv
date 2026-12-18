@@ -1,0 +1,8 @@
+status,records,net_paise,absolute_paise
+Bank mismatch,20,-18000,18000
+Gateway mismatch,20,2500,2500
+Matched,9900,0,0
+Missing bank,20,-4389646,4389646
+Missing gateway,20,0,0
+Multiple credits,20,4682951,4682951
+Unknown reference,1,25800,25800

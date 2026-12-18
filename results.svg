@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 468" font-family="sans-serif" fill="#163045">
+<rect width="100%" height="100%" fill="#f2f7fa" rx="16"/>
+<text x="28" y="38" font-size="23" font-weight="bold">Exceptions by category</text>
+<text x="28" y="69" fill="#087e74">Records</text>
+<text x="28" y="110">Bank Mismatch</text>
+<rect x="215" y="94" width="445.0" height="14" fill="#087e74"/>
+<text x="670.0" y="107">20.00</text>
+<text x="28" y="170">Gateway Mismatch</text>
+<rect x="215" y="154" width="445.0" height="14" fill="#087e74"/>
+<text x="670.0" y="167">20.00</text>
+<text x="28" y="230">Missing Bank</text>
+<rect x="215" y="214" width="445.0" height="14" fill="#087e74"/>
+<text x="670.0" y="227">20.00</text>
+<text x="28" y="290">Missing Gateway</text>
+<rect x="215" y="274" width="445.0" height="14" fill="#087e74"/>
+<text x="670.0" y="287">20.00</text>
+<text x="28" y="350">Multiple Credits</text>
+<rect x="215" y="334" width="445.0" height="14" fill="#087e74"/>
+<text x="670.0" y="347">20.00</text>
+<text x="28" y="410">Unknown Reference</text>
+<rect x="215" y="394" width="22.25" height="14" fill="#087e74"/>
+<text x="247.25" y="407">1.00</text>
+</svg>
